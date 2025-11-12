@@ -1,0 +1,5 @@
+{
+  "name": "Sora Studio",
+  "description": "A web application to generate videos from text prompts using advanced AI models. Select a model, type your creative vision, and watch it come to life.",
+  "requestFramePermissions": []
+}
