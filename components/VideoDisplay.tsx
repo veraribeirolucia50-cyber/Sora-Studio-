@@ -13,7 +13,7 @@ const MediaDisplay: React.FC<MediaDisplayProps> = ({ mediaType, videoUrls, image
   const hasContent = (mediaType === 'video' && videoUrls.length > 0) || (mediaType === 'image' && imageUrls.length > 0);
 
   return (
-    <div className="w-full max-w-3xl aspect-video bg-black rounded-lg shadow-2xl flex items-center justify-center border border-gray-300 dark:border-gray-700 overflow-hidden">
+    <div className="w-full max-w-3xl aspect-video bg-black rounded-lg shadow-2xl flex items-center justify-center border border-gray-300 dark:border-gray-800 overflow-hidden">
       {isLoading ? (
         <div className="text-center p-4">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-400 mx-auto"></div>

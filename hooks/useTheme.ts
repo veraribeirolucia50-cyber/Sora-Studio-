@@ -8,11 +8,8 @@ const getInitialTheme = (): Theme => {
         if (storedTheme) {
             return storedTheme;
         }
-        return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
-            ? 'dark'
-            : 'light';
     }
-    return 'dark';
+    return 'light';
 };
 
 

@@ -132,7 +132,7 @@ export default function App() {
 
   if (apiKeySelected === null) {
     return (
-      <div className="flex items-center justify-center min-h-screen bg-gray-100 dark:bg-gray-900">
+      <div className="flex items-center justify-center min-h-screen bg-white dark:bg-black">
         <div className="text-gray-900 dark:text-white">Loading...</div>
       </div>
     );
@@ -147,7 +147,7 @@ export default function App() {
     : MODELS;
 
   return (
-    <div className="flex flex-col min-h-screen bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 font-sans">
+    <div className="flex flex-col min-h-screen bg-white dark:bg-black text-gray-900 dark:text-gray-100 font-sans">
       <Header />
       <main className="flex-grow flex flex-col items-center justify-center p-4 md:p-6 w-full">
         <MediaDisplay 
@@ -159,7 +159,7 @@ export default function App() {
           error={error} 
         />
       </main>
-      <footer className="sticky bottom-0 left-0 right-0 bg-gray-100/80 dark:bg-gray-900/80 backdrop-blur-sm p-4 border-t border-gray-200 dark:border-gray-700">
+      <footer className="sticky bottom-0 left-0 right-0 bg-white/80 dark:bg-black/80 backdrop-blur-sm p-4 border-t border-gray-200 dark:border-gray-800">
         <div className="max-w-3xl mx-auto">
           <PromptInput
             prompt={prompt}
